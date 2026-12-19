@@ -10,6 +10,7 @@
 #OTHER CONFIGS 
 
 -SCEDULING
+  
   SEND_TIME (or SCHEDULE_HOUR / SCHEDULE_MINUTE): Scheduled time to send the message (hour and minute).
 
   RETRY_COUNT (or MAX_RETRIES): Number of retry attempts if sending fails.
@@ -17,6 +18,7 @@
   INTERVAL: Time interval between repeated sends.
 
 -LISTS & FILES
+ 
   CONTACTS_FILE (or CSV_PATH): Path to the file containing the contact list (e.g., contacts.csv).
 
   MEDIA_PATH (or IMAGE_PATH): Path to an image or file to attach to the message.
